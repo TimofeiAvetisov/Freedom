@@ -1,0 +1,421 @@
+﻿tier,exclude,name,through,term,relevant,hits,authors,authors_with,share
+контроль,все,,noun,burden,3,0,1,0,0
+контроль,все,,noun,S,3,0,1,0,0
+контроль,все,,family,burden,4,0,1,0,0
+контроль,все,,family,S,4,0,1,0,0
+контроль,все,,dictionary,burden,5,0,1,0,0
+контроль,все,,dictionary,S,5,0,1,0,0
+контроль,все,,vector,burden,5,0,1,0,0
+контроль,все,,vector,S,5,0,1,0,0
+контроль,все,,all,burden,5,0,1,0,0
+контроль,все,,all,S,5,0,1,0,0
+контроль,однозначные,,noun,burden,2,0,1,0,0
+контроль,однозначные,,noun,S,2,0,1,0,0
+контроль,однозначные,,family,burden,3,0,1,0,0
+контроль,однозначные,,family,S,3,0,1,0,0
+контроль,однозначные,,dictionary,burden,4,0,1,0,0
+контроль,однозначные,,dictionary,S,4,0,1,0,0
+контроль,однозначные,,vector,burden,4,0,1,0,0
+контроль,однозначные,,vector,S,4,0,1,0,0
+контроль,однозначные,,all,burden,4,0,1,0,0
+контроль,однозначные,,all,S,4,0,1,0,0
+контроль,id,ush3,noun,burden,0,0,0,0,
+контроль,id,ush3,noun,S,0,0,0,0,
+контроль,id,ush3,family,burden,0,0,0,0,
+контроль,id,ush3,family,S,0,0,0,0,
+контроль,id,ush3,dictionary,burden,0,0,0,0,
+контроль,id,ush3,dictionary,S,0,0,0,0,
+контроль,id,ush3,vector,burden,0,0,0,0,
+контроль,id,ush3,vector,S,0,0,0,0,
+контроль,id,ush3,all,burden,0,0,0,0,
+контроль,id,ush3,all,S,0,0,0,0,
+контроль,author,К. Д. Ушинский,noun,burden,0,0,0,0,
+контроль,author,К. Д. Ушинский,noun,S,0,0,0,0,
+контроль,author,К. Д. Ушинский,family,burden,0,0,0,0,
+контроль,author,К. Д. Ушинский,family,S,0,0,0,0,
+контроль,author,К. Д. Ушинский,dictionary,burden,0,0,0,0,
+контроль,author,К. Д. Ушинский,dictionary,S,0,0,0,0,
+контроль,author,К. Д. Ушинский,vector,burden,0,0,0,0,
+контроль,author,К. Д. Ушинский,vector,S,0,0,0,0,
+контроль,author,К. Д. Ушинский,all,burden,0,0,0,0,
+контроль,author,К. Д. Ушинский,all,S,0,0,0,0,
+основа,все,,noun,burden,25,2,4,1,0.0847457627
+основа,все,,noun,S,25,1,4,1,0.0423728814
+основа,все,,family,burden,40,3,5,1,0.0797385621
+основа,все,,family,S,40,1,5,1,0.0261437908
+основа,все,,dictionary,burden,59,6,5,3,0.0527268613
+основа,все,,dictionary,S,59,3,5,2,0.0235347364
+основа,все,,vector,burden,71,6,5,3,0.0413780856
+основа,все,,vector,S,71,3,5,2,0.0184691884
+основа,все,,all,burden,78,6,5,3,0.00718204796
+основа,все,,all,S,78,3,5,2,0.00320572098
+основа,однозначные,,noun,burden,22,2,4,1,0.0873362445
+основа,однозначные,,noun,S,22,1,4,1,0.0436681223
+основа,однозначные,,family,burden,30,3,5,1,0.0937019969
+основа,однозначные,,family,S,30,1,5,1,0.0307219662
+основа,однозначные,,dictionary,burden,42,5,5,2,0.070562636
+основа,однозначные,,dictionary,S,42,3,5,2,0.0323282561
+основа,однозначные,,vector,burden,42,5,5,2,0.070562636
+основа,однозначные,,vector,S,42,3,5,2,0.0323282561
+основа,однозначные,,all,burden,44,5,5,2,0.0241219914
+основа,однозначные,,all,S,44,3,5,2,0.011051485
+основа,id,case,noun,burden,24,2,4,1,0.085106383
+основа,id,case,noun,S,24,1,4,1,0.0425531915
+основа,id,case,family,burden,38,3,5,1,0.0801576873
+основа,id,case,family,S,38,1,5,1,0.0262812089
+основа,id,case,dictionary,burden,54,5,5,2,0.0517202096
+основа,id,case,dictionary,S,54,3,5,2,0.0236956026
+основа,id,case,vector,burden,63,5,5,2,0.0407028869
+основа,id,case,vector,S,63,3,5,2,0.0186480186
+основа,id,case,all,burden,70,5,5,2,0.00700876868
+основа,id,case,all,S,70,3,5,2,0.00321106583
+основа,id,brothers,noun,burden,21,0,4,0,0
+основа,id,brothers,noun,S,21,0,4,0,0
+основа,id,brothers,family,burden,34,0,5,0,0
+основа,id,brothers,family,S,34,0,5,0,0
+основа,id,brothers,dictionary,burden,52,3,5,2,0.012950013
+основа,id,brothers,dictionary,S,52,2,5,1,0.0113960114
+основа,id,brothers,vector,burden,64,3,5,2,0.00985610093
+основа,id,brothers,vector,S,64,2,5,1,0.00867336882
+основа,id,brothers,all,burden,70,3,5,2,0.00215303794
+основа,id,brothers,all,S,70,2,5,1,0.00189467338
+основа,id,notes,noun,burden,24,2,4,1,0.085106383
+основа,id,notes,noun,S,24,1,4,1,0.0425531915
+основа,id,notes,family,burden,37,3,5,1,0.0814419226
+основа,id,notes,family,S,37,1,5,1,0.0267022697
+основа,id,notes,dictionary,burden,53,6,5,3,0.0552787663
+основа,id,notes,dictionary,S,53,3,5,2,0.0246737841
+основа,id,notes,vector,burden,63,6,5,3,0.0438712107
+основа,id,notes,vector,S,63,3,5,2,0.0195819996
+основа,id,notes,all,burden,70,6,5,3,0.00725359567
+основа,id,notes,all,S,70,3,5,2,0.00323765643
+основа,id,serg,noun,burden,25,2,4,1,0.0847457627
+основа,id,serg,noun,S,25,1,4,1,0.0423728814
+основа,id,serg,family,burden,39,3,4,1,0.0799475754
+основа,id,serg,family,S,39,1,4,1,0.0262123198
+основа,id,serg,dictionary,burden,55,4,4,2,0.0434782609
+основа,id,serg,dictionary,S,55,1,4,1,0.0138026225
+основа,id,serg,vector,burden,65,4,4,2,0.0342701723
+основа,id,serg,vector,S,65,1,4,1,0.0108794198
+основа,id,serg,all,burden,71,4,4,2,0.00591725239
+основа,id,serg,all,S,71,1,4,1,0.00187849282
+основа,id,demons,noun,burden,21,2,4,1,0.0900900901
+основа,id,demons,noun,S,21,1,4,1,0.045045045
+основа,id,demons,family,burden,34,3,5,1,0.0860366714
+основа,id,demons,family,S,34,1,5,1,0.0282087447
+основа,id,demons,dictionary,burden,51,6,5,3,0.0600670276
+основа,id,demons,dictionary,S,51,3,5,2,0.0268110338
+основа,id,demons,vector,burden,61,6,5,3,0.052347787
+основа,id,demons,vector,S,61,3,5,2,0.0233655358
+основа,id,demons,all,burden,67,6,5,3,0.00912687532
+основа,id,demons,all,S,67,3,5,2,0.00407379843
+основа,id,crime,noun,burden,21,2,4,1,0.0884955752
+основа,id,crime,noun,S,21,1,4,1,0.0442477876
+основа,id,crime,family,burden,35,3,5,1,0.0833333333
+основа,id,crime,family,S,35,1,5,1,0.0273224044
+основа,id,crime,dictionary,burden,53,6,5,3,0.0554761905
+основа,id,crime,dictionary,S,53,3,5,2,0.0247619048
+основа,id,crime,vector,burden,64,6,5,3,0.0454191033
+основа,id,crime,vector,S,64,3,5,2,0.0202729045
+основа,id,crime,all,burden,69,6,5,3,0.010689054
+основа,id,crime,all,S,69,3,5,2,0.00477107992
+основа,id,ber,noun,burden,21,2,3,1,0.222222222
+основа,id,ber,noun,S,21,1,3,1,0.111111111
+основа,id,ber,family,burden,34,3,4,1,0.169916435
+основа,id,ber,family,S,34,1,4,1,0.0557103064
+основа,id,ber,dictionary,burden,51,6,4,3,0.0883579826
+основа,id,ber,dictionary,S,51,3,4,2,0.0394387562
+основа,id,ber,vector,burden,62,6,4,3,0.0618201114
+основа,id,ber,vector,S,62,3,4,2,0.0275935261
+основа,id,ber,all,burden,68,6,4,3,0.00799259056
+основа,id,ber,all,S,68,3,4,2,0.00356750823
+основа,id,ward,noun,burden,22,2,4,1,0.0858369099
+основа,id,ward,noun,S,22,1,4,1,0.0429184549
+основа,id,ward,family,burden,35,3,5,1,0.0810092961
+основа,id,ward,family,S,35,1,5,1,0.026560425
+основа,id,ward,dictionary,burden,52,6,5,3,0.053699009
+основа,id,ward,dictionary,S,52,3,5,2,0.0239686564
+основа,id,ward,vector,burden,63,6,5,3,0.0421719457
+основа,id,ward,vector,S,63,3,5,2,0.0188235294
+основа,id,ward,all,burden,69,6,5,3,0.00730968926
+основа,id,ward,all,S,69,3,5,2,0.00326269392
+основа,id,niet,noun,burden,21,2,3,1,0.0930232558
+основа,id,niet,noun,S,21,1,3,1,0.0465116279
+основа,id,niet,family,burden,34,3,4,1,0.0937019969
+основа,id,niet,family,S,34,1,4,1,0.0307219662
+основа,id,niet,dictionary,burden,51,6,4,3,0.0668579627
+основа,id,niet,dictionary,S,51,3,4,2,0.0298421808
+основа,id,niet,vector,burden,63,6,4,3,0.0496061316
+основа,id,niet,vector,S,63,3,4,2,0.0221417926
+основа,id,niet,all,burden,70,6,4,3,0.00739494731
+основа,id,niet,all,S,70,3,4,2,0.00330074902
+основа,author,А. П. Чехов,noun,burden,21,2,3,1,0.0862068966
+основа,author,А. П. Чехов,noun,S,21,1,3,1,0.0431034483
+основа,author,А. П. Чехов,family,burden,33,3,4,1,0.0814419226
+основа,author,А. П. Чехов,family,S,33,1,4,1,0.0267022697
+основа,author,А. П. Чехов,dictionary,burden,47,5,4,2,0.0526804363
+основа,author,А. П. Чехов,dictionary,S,47,3,4,2,0.0241355303
+основа,author,А. П. Чехов,vector,burden,55,5,4,2,0.0414915006
+основа,author,А. П. Чехов,vector,S,55,3,4,2,0.0190093219
+основа,author,А. П. Чехов,all,burden,61,5,4,2,0.00713354179
+основа,author,А. П. Чехов,all,S,61,3,4,2,0.0032682306
+основа,author,Ф. М. Достоевский,noun,burden,12,0,3,0,0
+основа,author,Ф. М. Достоевский,noun,S,12,0,3,0,0
+основа,author,Ф. М. Достоевский,family,burden,20,0,4,0,0
+основа,author,Ф. М. Достоевский,family,S,20,0,4,0,0
+основа,author,Ф. М. Достоевский,dictionary,burden,32,3,4,2,0.0172532781
+основа,author,Ф. М. Достоевский,dictionary,S,32,2,4,1,0.0151828847
+основа,author,Ф. М. Достоевский,vector,burden,39,3,4,2,0.0162760417
+основа,author,Ф. М. Достоевский,vector,S,39,2,4,1,0.0143229167
+основа,author,Ф. М. Достоевский,all,burden,42,3,4,2,0.00935278713
+основа,author,Ф. М. Достоевский,all,S,42,2,4,1,0.00823045267
+основа,author,Л. Н. Толстой,noun,burden,25,2,4,1,0.0847457627
+основа,author,Л. Н. Толстой,noun,S,25,1,4,1,0.0423728814
+основа,author,Л. Н. Толстой,family,burden,39,3,4,1,0.0799475754
+основа,author,Л. Н. Толстой,family,S,39,1,4,1,0.0262123198
+основа,author,Л. Н. Толстой,dictionary,burden,55,4,4,2,0.0434782609
+основа,author,Л. Н. Толстой,dictionary,S,55,1,4,1,0.0138026225
+основа,author,Л. Н. Толстой,vector,burden,65,4,4,2,0.0342701723
+основа,author,Л. Н. Толстой,vector,S,65,1,4,1,0.0108794198
+основа,author,Л. Н. Толстой,all,burden,71,4,4,2,0.00591725239
+основа,author,Л. Н. Толстой,all,S,71,1,4,1,0.00187849282
+основа,author,Н. А. Бердяев,noun,burden,21,2,3,1,0.222222222
+основа,author,Н. А. Бердяев,noun,S,21,1,3,1,0.111111111
+основа,author,Н. А. Бердяев,family,burden,34,3,4,1,0.169916435
+основа,author,Н. А. Бердяев,family,S,34,1,4,1,0.0557103064
+основа,author,Н. А. Бердяев,dictionary,burden,51,6,4,3,0.0883579826
+основа,author,Н. А. Бердяев,dictionary,S,51,3,4,2,0.0394387562
+основа,author,Н. А. Бердяев,vector,burden,62,6,4,3,0.0618201114
+основа,author,Н. А. Бердяев,vector,S,62,3,4,2,0.0275935261
+основа,author,Н. А. Бердяев,all,burden,68,6,4,3,0.00799259056
+основа,author,Н. А. Бердяев,all,S,68,3,4,2,0.00356750823
+основа,author,Ф. Ницше,noun,burden,21,2,3,1,0.0930232558
+основа,author,Ф. Ницше,noun,S,21,1,3,1,0.0465116279
+основа,author,Ф. Ницше,family,burden,34,3,4,1,0.0937019969
+основа,author,Ф. Ницше,family,S,34,1,4,1,0.0307219662
+основа,author,Ф. Ницше,dictionary,burden,51,6,4,3,0.0668579627
+основа,author,Ф. Ницше,dictionary,S,51,3,4,2,0.0298421808
+основа,author,Ф. Ницше,vector,burden,63,6,4,3,0.0496061316
+основа,author,Ф. Ницше,vector,S,63,3,4,2,0.0221417926
+основа,author,Ф. Ницше,all,burden,70,6,4,3,0.00739494731
+основа,author,Ф. Ницше,all,S,70,3,4,2,0.00330074902
+проба,все,,noun,burden,10,1,3,1,0.216666667
+проба,все,,noun,S,10,1,3,1,0.216666667
+проба,все,,family,burden,11,1,3,1,0.188405797
+проба,все,,family,S,11,1,3,1,0.188405797
+проба,все,,dictionary,burden,20,1,4,1,0.100775194
+проба,все,,dictionary,S,20,1,4,1,0.100775194
+проба,все,,vector,burden,26,1,5,1,0.0858085809
+проба,все,,vector,S,26,1,5,1,0.0858085809
+проба,все,,all,burden,29,1,5,1,0.0439932318
+проба,все,,all,S,29,1,5,1,0.0439932318
+проба,однозначные,,noun,burden,8,1,3,1,0.240740741
+проба,однозначные,,noun,S,8,1,3,1,0.240740741
+проба,однозначные,,family,burden,9,1,3,1,0.206349206
+проба,однозначные,,family,S,9,1,3,1,0.206349206
+проба,однозначные,,dictionary,burden,17,1,4,1,0.109704641
+проба,однозначные,,dictionary,S,17,1,4,1,0.109704641
+проба,однозначные,,vector,burden,19,1,5,1,0.101960784
+проба,однозначные,,vector,S,19,1,5,1,0.101960784
+проба,однозначные,,all,burden,21,1,5,1,0.060324826
+проба,однозначные,,all,S,21,1,5,1,0.060324826
+проба,id,escape,noun,burden,7,0,3,0,0
+проба,id,escape,noun,S,7,0,3,0,0
+проба,id,escape,family,burden,8,0,3,0,0
+проба,id,escape,family,S,8,0,3,0,0
+проба,id,escape,dictionary,burden,15,0,4,0,0
+проба,id,escape,dictionary,S,15,0,4,0,0
+проба,id,escape,vector,burden,21,0,5,0,0
+проба,id,escape,vector,S,21,0,5,0,0
+проба,id,escape,all,burden,24,0,5,0,0
+проба,id,escape,all,S,24,0,5,0,0
+проба,id,stranger,noun,burden,10,1,3,1,0.216666667
+проба,id,stranger,noun,S,10,1,3,1,0.216666667
+проба,id,stranger,family,burden,11,1,3,1,0.188405797
+проба,id,stranger,family,S,11,1,3,1,0.188405797
+проба,id,stranger,dictionary,burden,20,1,4,1,0.100775194
+проба,id,stranger,dictionary,S,20,1,4,1,0.100775194
+проба,id,stranger,vector,burden,25,1,5,1,0.0875420875
+проба,id,stranger,vector,S,25,1,5,1,0.0875420875
+проба,id,stranger,all,burden,28,1,5,1,0.0444444444
+проба,id,stranger,all,S,28,1,5,1,0.0444444444
+проба,id,man,noun,burden,8,1,3,1,0.240740741
+проба,id,man,noun,S,8,1,3,1,0.240740741
+проба,id,man,family,burden,9,1,3,1,0.206349206
+проба,id,man,family,S,9,1,3,1,0.206349206
+проба,id,man,dictionary,burden,16,1,4,1,0.114035088
+проба,id,man,dictionary,S,16,1,4,1,0.114035088
+проба,id,man,vector,burden,22,1,5,1,0.0952380952
+проба,id,man,vector,S,22,1,5,1,0.0952380952
+проба,id,man,all,burden,25,1,5,1,0.0463458111
+проба,id,man,all,S,25,1,5,1,0.0463458111
+проба,id,frankl,noun,burden,7,1,2,1,0.254901961
+проба,id,frankl,noun,S,7,1,2,1,0.254901961
+проба,id,frankl,family,burden,7,1,2,1,0.254901961
+проба,id,frankl,family,S,7,1,2,1,0.254901961
+проба,id,frankl,dictionary,burden,15,1,3,1,0.123809524
+проба,id,frankl,dictionary,S,15,1,3,1,0.123809524
+проба,id,frankl,vector,burden,20,1,4,1,0.105691057
+проба,id,frankl,vector,S,20,1,4,1,0.105691057
+проба,id,frankl,all,burden,23,1,4,1,0.0486891386
+проба,id,frankl,all,S,23,1,4,1,0.0486891386
+проба,id,myth,noun,burden,8,1,2,1,0.240740741
+проба,id,myth,noun,S,8,1,2,1,0.240740741
+проба,id,myth,family,burden,9,1,2,1,0.206349206
+проба,id,myth,family,S,9,1,2,1,0.206349206
+проба,id,myth,dictionary,burden,16,1,3,1,0.114035088
+проба,id,myth,dictionary,S,16,1,3,1,0.114035088
+проба,id,myth,vector,burden,22,1,5,1,0.0952380952
+проба,id,myth,vector,S,22,1,5,1,0.0952380952
+проба,id,myth,all,burden,24,1,5,1,0.0523138833
+проба,id,myth,all,S,24,1,5,1,0.0523138833
+проба,id,trial,noun,burden,10,1,3,1,0.216666667
+проба,id,trial,noun,S,10,1,3,1,0.216666667
+проба,id,trial,family,burden,11,1,3,1,0.188405797
+проба,id,trial,family,S,11,1,3,1,0.188405797
+проба,id,trial,dictionary,burden,20,1,4,1,0.100775194
+проба,id,trial,dictionary,S,20,1,4,1,0.100775194
+проба,id,trial,vector,burden,24,1,4,1,0.0912280702
+проба,id,trial,vector,S,24,1,4,1,0.0912280702
+проба,id,trial,all,burden,25,1,4,1,0.0744985673
+проба,id,trial,all,S,25,1,4,1,0.0744985673
+проба,id,human,noun,burden,10,1,3,1,0.216666667
+проба,id,human,noun,S,10,1,3,1,0.216666667
+проба,id,human,family,burden,11,1,3,1,0.188405797
+проба,id,human,family,S,11,1,3,1,0.188405797
+проба,id,human,dictionary,burden,18,1,3,1,0.131313131
+проба,id,human,dictionary,S,18,1,3,1,0.131313131
+проба,id,human,vector,burden,22,1,4,1,0.112554113
+проба,id,human,vector,S,22,1,4,1,0.112554113
+проба,id,human,all,burden,25,1,4,1,0.0500963391
+проба,id,human,all,S,25,1,4,1,0.0500963391
+проба,author,Э. Фромм,noun,burden,5,0,2,0,0
+проба,author,Э. Фромм,noun,S,5,0,2,0,0
+проба,author,Э. Фромм,family,burden,6,0,2,0,0
+проба,author,Э. Фромм,family,S,6,0,2,0,0
+проба,author,Э. Фромм,dictionary,burden,11,0,3,0,0
+проба,author,Э. Фромм,dictionary,S,11,0,3,0,0
+проба,author,Э. Фромм,vector,burden,17,0,4,0,0
+проба,author,Э. Фромм,vector,S,17,0,4,0,0
+проба,author,Э. Фромм,all,burden,20,0,4,0,0
+проба,author,Э. Фромм,all,S,20,0,4,0,0
+проба,author,А. Камю,noun,burden,8,1,2,1,0.240740741
+проба,author,А. Камю,noun,S,8,1,2,1,0.240740741
+проба,author,А. Камю,family,burden,9,1,2,1,0.206349206
+проба,author,А. Камю,family,S,9,1,2,1,0.206349206
+проба,author,А. Камю,dictionary,burden,16,1,3,1,0.114035088
+проба,author,А. Камю,dictionary,S,16,1,3,1,0.114035088
+проба,author,А. Камю,vector,burden,21,1,4,1,0.0973782772
+проба,author,А. Камю,vector,S,21,1,4,1,0.0973782772
+проба,author,А. Камю,all,burden,23,1,4,1,0.0529531568
+проба,author,А. Камю,all,S,23,1,4,1,0.0529531568
+проба,author,В. Франкл,noun,burden,7,1,2,1,0.254901961
+проба,author,В. Франкл,noun,S,7,1,2,1,0.254901961
+проба,author,В. Франкл,family,burden,7,1,2,1,0.254901961
+проба,author,В. Франкл,family,S,7,1,2,1,0.254901961
+проба,author,В. Франкл,dictionary,burden,15,1,3,1,0.123809524
+проба,author,В. Франкл,dictionary,S,15,1,3,1,0.123809524
+проба,author,В. Франкл,vector,burden,20,1,4,1,0.105691057
+проба,author,В. Франкл,vector,S,20,1,4,1,0.105691057
+проба,author,В. Франкл,all,burden,23,1,4,1,0.0486891386
+проба,author,В. Франкл,all,S,23,1,4,1,0.0486891386
+проба,author,Ф. Кафка,noun,burden,10,1,3,1,0.216666667
+проба,author,Ф. Кафка,noun,S,10,1,3,1,0.216666667
+проба,author,Ф. Кафка,family,burden,11,1,3,1,0.188405797
+проба,author,Ф. Кафка,family,S,11,1,3,1,0.188405797
+проба,author,Ф. Кафка,dictionary,burden,20,1,4,1,0.100775194
+проба,author,Ф. Кафка,dictionary,S,20,1,4,1,0.100775194
+проба,author,Ф. Кафка,vector,burden,24,1,4,1,0.0912280702
+проба,author,Ф. Кафка,vector,S,24,1,4,1,0.0912280702
+проба,author,Ф. Кафка,all,burden,25,1,4,1,0.0744985673
+проба,author,Ф. Кафка,all,S,25,1,4,1,0.0744985673
+проба,author,Ж.-П. Сартр,noun,burden,10,1,3,1,0.216666667
+проба,author,Ж.-П. Сартр,noun,S,10,1,3,1,0.216666667
+проба,author,Ж.-П. Сартр,family,burden,11,1,3,1,0.188405797
+проба,author,Ж.-П. Сартр,family,S,11,1,3,1,0.188405797
+проба,author,Ж.-П. Сартр,dictionary,burden,18,1,3,1,0.131313131
+проба,author,Ж.-П. Сартр,dictionary,S,18,1,3,1,0.131313131
+проба,author,Ж.-П. Сартр,vector,burden,22,1,4,1,0.112554113
+проба,author,Ж.-П. Сартр,vector,S,22,1,4,1,0.112554113
+проба,author,Ж.-П. Сартр,all,burden,25,1,4,1,0.0500963391
+проба,author,Ж.-П. Сартр,all,S,25,1,4,1,0.0500963391
+часть,все,,noun,burden,4,0,2,0,0
+часть,все,,noun,S,4,0,2,0,0
+часть,все,,family,burden,5,0,2,0,0
+часть,все,,family,S,5,0,2,0,0
+часть,все,,dictionary,burden,9,0,3,0,0
+часть,все,,dictionary,S,9,0,3,0,0
+часть,все,,vector,burden,11,0,3,0,0
+часть,все,,vector,S,11,0,3,0,0
+часть,все,,all,burden,14,0,3,0,0
+часть,все,,all,S,14,0,3,0,0
+часть,однозначные,,noun,burden,3,0,1,0,0
+часть,однозначные,,noun,S,3,0,1,0,0
+часть,однозначные,,family,burden,4,0,1,0,0
+часть,однозначные,,family,S,4,0,1,0,0
+часть,однозначные,,dictionary,burden,7,0,2,0,0
+часть,однозначные,,dictionary,S,7,0,2,0,0
+часть,однозначные,,vector,burden,9,0,2,0,0
+часть,однозначные,,vector,S,9,0,2,0,0
+часть,однозначные,,all,burden,10,0,2,0,0
+часть,однозначные,,all,S,10,0,2,0,0
+часть,id,sch,noun,burden,1,0,1,0,0
+часть,id,sch,noun,S,1,0,1,0,0
+часть,id,sch,family,burden,1,0,1,0,0
+часть,id,sch,family,S,1,0,1,0,0
+часть,id,sch,dictionary,burden,3,0,2,0,0
+часть,id,sch,dictionary,S,3,0,2,0,0
+часть,id,sch,vector,burden,3,0,2,0,0
+часть,id,sch,vector,S,3,0,2,0,0
+часть,id,sch,all,burden,3,0,2,0,0
+часть,id,sch,all,S,3,0,2,0,0
+часть,id,may,noun,burden,4,0,2,0,0
+часть,id,may,noun,S,4,0,2,0,0
+часть,id,may,family,burden,5,0,2,0,0
+часть,id,may,family,S,5,0,2,0,0
+часть,id,may,dictionary,burden,8,0,2,0,0
+часть,id,may,dictionary,S,8,0,2,0,0
+часть,id,may,vector,burden,10,0,2,0,0
+часть,id,may,vector,S,10,0,2,0,0
+часть,id,may,all,burden,13,0,2,0,0
+часть,id,may,all,S,13,0,2,0,0
+часть,id,aph,noun,burden,3,0,1,0,0
+часть,id,aph,noun,S,3,0,1,0,0
+часть,id,aph,family,burden,4,0,1,0,0
+часть,id,aph,family,S,4,0,1,0,0
+часть,id,aph,dictionary,burden,7,0,2,0,0
+часть,id,aph,dictionary,S,7,0,2,0,0
+часть,id,aph,vector,burden,9,0,2,0,0
+часть,id,aph,vector,S,9,0,2,0,0
+часть,id,aph,all,burden,12,0,2,0,0
+часть,id,aph,all,S,12,0,2,0,0
+часть,author,А. Шопенгауэр,noun,burden,1,0,1,0,0
+часть,author,А. Шопенгауэр,noun,S,1,0,1,0,0
+часть,author,А. Шопенгауэр,family,burden,1,0,1,0,0
+часть,author,А. Шопенгауэр,family,S,1,0,1,0,0
+часть,author,А. Шопенгауэр,dictionary,burden,3,0,2,0,0
+часть,author,А. Шопенгауэр,dictionary,S,3,0,2,0,0
+часть,author,А. Шопенгауэр,vector,burden,3,0,2,0,0
+часть,author,А. Шопенгауэр,vector,S,3,0,2,0,0
+часть,author,А. Шопенгауэр,all,burden,3,0,2,0,0
+часть,author,А. Шопенгауэр,all,S,3,0,2,0,0
+часть,author,Р. Мэй,noun,burden,4,0,2,0,0
+часть,author,Р. Мэй,noun,S,4,0,2,0,0
+часть,author,Р. Мэй,family,burden,5,0,2,0,0
+часть,author,Р. Мэй,family,S,5,0,2,0,0
+часть,author,Р. Мэй,dictionary,burden,8,0,2,0,0
+часть,author,Р. Мэй,dictionary,S,8,0,2,0,0
+часть,author,Р. Мэй,vector,burden,10,0,2,0,0
+часть,author,Р. Мэй,vector,S,10,0,2,0,0
+часть,author,Р. Мэй,all,burden,13,0,2,0,0
+часть,author,Р. Мэй,all,S,13,0,2,0,0
+часть,author,С. Кьеркегор,noun,burden,3,0,1,0,0
+часть,author,С. Кьеркегор,noun,S,3,0,1,0,0
+часть,author,С. Кьеркегор,family,burden,4,0,1,0,0
+часть,author,С. Кьеркегор,family,S,4,0,1,0,0
+часть,author,С. Кьеркегор,dictionary,burden,7,0,2,0,0
+часть,author,С. Кьеркегор,dictionary,S,7,0,2,0,0
+часть,author,С. Кьеркегор,vector,burden,9,0,2,0,0
+часть,author,С. Кьеркегор,vector,S,9,0,2,0,0
+часть,author,С. Кьеркегор,all,burden,12,0,2,0,0
+часть,author,С. Кьеркегор,all,S,12,0,2,0,0
